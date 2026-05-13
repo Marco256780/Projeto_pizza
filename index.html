@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gregorio's Pizza</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="topo">
+
+        <img src="pizza_mibombo.png" class="pizza-topo">
+
+        <div class="titulo">
+            <h1>GREGORIO'S PIZZA</h1>
+
+            <p>
+                A melhor pizza que você irá comer hoje.
+                Não perca tempo e peça agora!
+            </p>
+        </div>
+
+        <img src="gregorio's.png" class="logo">
+    </header>
+
+    <!-- CARDÁPIO -->
+    <main class="container">
+
+        <!-- Tradicionais -->
+        <section class="cardapio">
+            <h2>Sabores Tradicionais</h2>
+
+            <div class="item">
+                <span>Frango c/ Catupiry</span>
+                <span>R$ 20,00</span>
+            </div>
+
+            <div class="item">
+                <span>Quatro Queijos</span>
+                <span>R$ 20,00</span>
+            </div>
+
+            <div class="item">
+                <span>Marguerita</span>
+                <span>R$ 20,00</span>
+            </div>
+
+            <div class="item">
+                <span>Palmito c/ Cebola</span>
+                <span>R$ 20,00</span>
+            </div>
+        </section>
+
+        <!-- Especiais -->
+        <section class="cardapio">
+            <h2>Sabores Especiais</h2>
+
+            <div class="item">
+                <span>Strogonoff de Frango</span>
+                <span>R$ 30,00</span>
+            </div>
+
+            <div class="item">
+                <span>Strogonoff de Carne</span>
+                <span>R$ 30,00</span>
+            </div>
+
+            <div class="item">
+                <span>Costela</span>
+                <span>R$ 30,00</span>
+            </div>
+
+            <div class="item">
+                <span>Carne Seca</span>
+                <span>R$ 30,00</span>
+            </div>
+        </section>
+
+        <!-- Doces -->
+        <section class="cardapio doces">
+            <h2>Sabores Doces</h2>
+
+            <div class="item">
+                <span>Chocolate Branco</span>
+                <span>R$ 20,00</span>
+            </div>
+
+            <div class="item">
+                <span>Chocolate Preto</span>
+                <span>R$ 20,00</span>
+            </div>
+
+            <div class="item">
+                <span>Dois Amores</span>
+                <span>R$ 20,00</span>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+
+        <p>📍 Rua dos Bagual 525</p>
+
+        <p>📞 (41) 99977-3247</p>
+
+        <button onclick="abrirWhatsapp()">
+   Fazer Pedido
+</button>
+
+<script>
+function abrirWhatsapp() {
+   window.open(
+      "https://wa.me/554140028922?text=Olá,%20gostaria%20de%20fazer%20um%20pedido!",
+      "_blank"
+   );
+}
+
+
+</script>
+
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
