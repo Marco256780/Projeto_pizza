@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Caesar+Dressing&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #c62828;
+    color: white;
+    font-family: 'Caesar Dressing', serif;
+}
+
+/* TOPO */
+
+.topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 30px;
+}
+
+.pizza-topo{
+    width: 220px;
+}
+
+.logo{
+    width: 140px;
+}
+
+.titulo h1{
+    color: #ffeb3b;
+    font-size: 50px;
+}
+
+.titulo p{
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* CONTAINER */
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+
+    padding: 40px;
+}
+
+/* CARDÁPIOS */
+
+.cardapio{
+    width: 400px;
+
+    background: rgba(255,255,255,0.05);
+
+    padding: 25px;
+
+    border-radius: 10px;
+
+    margin: 20px;
+}
+
+.cardapio h2{
+    text-align: center;
+
+    color: #ffeb3b;
+
+    margin-bottom: 20px;
+
+    font-size: 32px;
+}
+
+.item{
+    display: flex;
+
+    justify-content: space-between;
+
+    margin: 15px 0;
+
+    border-bottom: 1px dotted #fff;
+
+    padding-bottom: 5px;
+}
+
+/* RODAPÉ */
+
+footer{
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    padding: 25px;
+
+    background: #8e0000;
+
+    margin-top: 40px;
+}
+
+button{
+    background: #ffeb3b;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    background: white;
+
+    transform: scale(1.05);
+}
+
+.logo img{
+  position: absolute; 
+  top: 15px;          
+  right: 15px;        
+}
+
+
